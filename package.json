@@ -1,0 +1,1 @@
+{"name":"cedarline-brain","private":true,"type":"module","scripts":{"build":"node scripts/build-data.mjs","test":"node scripts/build-data.mjs && node tests/smoke.mjs"},"dependencies":{"@netlify/blobs":"^8.1.0"}}

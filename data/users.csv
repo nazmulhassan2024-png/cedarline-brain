@@ -1,0 +1,4 @@
+user_id,name,email,title,role,access_groups
+U1,Nadia Rahman,nadia@cedarline.example,Operations Coordinator,Member,Everyone;Ops
+U2,Priya Nair,priya@cedarline.example,Finance Manager,Member,Everyone;Finance
+U3,Tariq Haddad,tariq@cedarline.example,Engineering Lead,Admin,Everyone;Ops;Finance

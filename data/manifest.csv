@@ -1,0 +1,11 @@
+doc_id,file_name,title,owner,status,last_modified,last_reviewed,access_group
+D01,Client_Onboarding_Checklist_v3.md,Client Onboarding Checklist v3,Lena Brooks,Approved,2026-09-15,2026-09-15,Ops
+D02,Client_Onboarding_Checklist_v4_DRAFT.md,Client Onboarding Checklist v4,Lena Brooks,Draft,2026-11-02,,Ops
+D03,Client_Onboarding_Checklist_2024.md,Client Onboarding Checklist,,Outdated,2024-03-10,2024-03-10,Ops
+D04,Vendor_Onboarding_Form_2024.md,Vendor Onboarding Form,,,2024-05-02,,Everyone
+D05,Vendor_Onboarding_Form_FINAL_v2.md,Vendor Onboarding Form FINAL v2,Priya Nair,,2026-09-28,,Everyone
+D06,Finance_Memo_Vendor_Onboarding_Update.md,Memo: Vendor Onboarding Update,Priya Nair,Approved,2026-10-01,2026-10-01,Everyone
+D07,Process_Owners.md,Process Owners,Jon Alvarez,Approved,2026-10-20,2026-10-20,Everyone
+D08,Ops_Sync_Notes_2026-10-08.md,Ops Sync Notes Oct 8 2026,Lena Brooks,Reference,2026-10-08,,Ops
+D09,Vendor_Directory.md,Vendor Directory,Operations,Approved,2026-10-25,2026-10-25,Everyone
+D10,Vendor_Z_Payment_Terms.md,Payment Terms: Zenith Plumbing Co.,Priya Nair,Approved,2026-08-12,2026-08-12,Finance
